@@ -18,7 +18,7 @@ export function HostPage() {
   const startRound = useStartRound(room?.code ?? '');
   const revealRoom = useRevealRoom(room?.code ?? '');
   const deck = getDeck(room?.deckId ?? selectedDeckId);
-  const joinUrl = room ? `${window.location.origin}/join/${room.code}` : '';
+  const joinUrl = room ? `${window.location.origin}/#/join/${room.code}` : '';
   const submittedCount = room?.submissions.length ?? 0;
   const playerCount = room?.players.length ?? 0;
   const correctEvents = useMemo(() => chronologicalEvents(deck.events), [deck.events]);
